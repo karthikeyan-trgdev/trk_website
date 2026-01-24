@@ -1749,7 +1749,7 @@ $('.testi-box-tab .tab-btn').hover(function() {
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                     position: "absolute",
-                    inset: "0"
+                    inset: "0",
                 });
                 wrapper.appendChild(mask);
             }

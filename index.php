@@ -1,186 +1,5 @@
-<!doctype html>
-<html class="no-js" lang="zxx">
+<?php include("header.php")?>
 
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Toprock Kitchen | Commercial Kitchens, Bakery, and Laundry Infrastructure</title>
-    <meta name="author" content="Toprock Kitchen">
-    <meta name="description" content="Toprock Kitchen Equipment is established as a premier specialist in the region's hospitality sector, focusing on commercial kitchens, bakery, and laundry infrastructure.">
-    <meta name="keywords" content="Toprock Kitchen Equipment is established as a premier specialist in the region's hospitality sector, focusing on commercial kitchens, bakery, and laundry infrastructure.">
-    <meta name="robots" content="INDEX,FOLLOW">
-
-    <!-- Mobile Specific Metas -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- Favicons - Place favicon.ico in the root directory -->
-    <link rel="apple-touch-icon" sizes="57x57" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="assets/img/trk/TRK_Logo.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/trk/TRK_Logo.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/trk/TRK_Logo.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/trk/TRK_Logo.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="assets/img/trk/TRK_Logo.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/trk/TRK_Logo.png">
-    <link rel="manifest" href="assets/img/trk/TRK_Logo.png">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="assets/img/trk/TRK_Logo.png">
-    <meta name="theme-color" content="#ffffff">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-
-
-    <!--==============================
-	  Google Fonts
-	============================== -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
-    <!-- <link rel="preconnect" href="assets/fonts/CabinetGrotesk-Variable.ttf">  -->
-
-    <!--==============================
-	    All CSS File
-	============================== -->
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <!-- Fontawesome Icon -->
-    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
-    <!--  Google Fonts -->
-
-    <!-- Magnific Popup -->
-    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
-    <!-- Swiper Slider -->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <!-- Theme Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
-
-</head>
-
-<body class="bg-color" id="show-grid">
-
-    <!--********************************
-   		Code Start From Here 
-	******************************** -->
-
-    <div class="cursor"></div>
-    <div class="cursor2"></div>
-
-    <!-- ====== Start Loading ====== -->
-
-    <div class="loader-wrap">
-        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
-            <path id="svg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
-        </svg>
-
-        <div class="loader-wrap-heading">
-            <div class="load-text">
-                <span>L</span>
-                <span>o</span>
-                <span>a</span>
-                <span>d</span>
-                <span>i</span>
-                <span>n</span>
-                <span>g</span>
-            </div>
-        </div>
-    </div><!--==============================
-    Sidemenu
-============================== -->
-    <!--==============================
-    Mobile Menu
-  ============================== -->
-    <div class="th-menu-wrapper">
-        <div class="th-menu-area text-center">
-            <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
-            <div class="mobile-logo">
-                <a href="index.html"><img src="assets/img/trk/TRK_Logo.png" alt="Faren "></a>
-            </div>
-
-            <div class="th-mobile-menu">
-                <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-                    <li>
-                        <a href="#">About us</a>
-                    </li>
-                    <li>
-                        <a href="#">Services</a>
-                    </li>
-                    <li>
-                        <a href="#">Products</a>
-                    </li>
-                    <li>
-                        <a href="#">Projects</a>
-                    </li>
-                    <li>
-                        <a href="#">Industries</a>
-                    </li>
-                    <li><a href="#">Contact us</a></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <!--==============================
-	Header Area
-==============================-->
-    <header class="th-header header-layout1 style2">
-        <div class="sticky-wrapper">
-            <!-- Main Menu Area -->
-            <div class="container th-container5">
-                <div class="menu-area">
-                    <div class="row align-items-center justify-content-between">
-                        <div class="col-auto">
-                            <div class="header-logo">
-                                <a href="index.html"><img src="assets/img/trk/TRK_Logo.png" alt="Toprock Kitchen"></a>
-                            </div>
-                        </div>
-                        <div class="col-auto">
-                            <nav class="main-menu d-none d-lg-inline-block">
-                                <ul>
-                                    <li>
-                                        <a href="index.html">Home</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">About us</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">Services</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">Products</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">Projects</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">Industries</a>
-                                    </li>
-                                    <li><a href="#">Contact us</a></li>
-                                </ul>
-                            </nav>
-                        </div>
-                        <div class="col-auto">
-                            <div class="header-button d-none d-lg-flex">
-                                <a href="#" class="th-btn black-border">Request a Quote</a>
-                            </div>
-                            <div class="header-button">
-                                <button type="button" class="th-menu-toggle d-inline-block d-lg-none"><i class="far fa-bars"></i></button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header><!--==============================
-Hero Area
-==============================-->
     <div class="th-hero-wrapper hero-9 position-relative">
         <div class="swiper showcase-slider-active2">
             <div class="swiper-wrapper">
@@ -367,7 +186,7 @@ About Area
             <div class="row justify-content-center align-items-center">
                 <div class="col-xl-6">
                     <div class="title-area text-center mb-35">
-                        <span class="sub-title style2 text-anime">Products</span>
+                        <span class="sub-title style2 text-anime">Our Products</span>
                         <h2 class="sec-title split-text text-uppercase">Powering <span>Commercial Kitchens</span> with Advanced Equipments.</h2>
                     </div>
                 </div>
@@ -381,9 +200,8 @@ About Area
                         </div>
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Heavy-Duty Cooking Range</a></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium sapiente cum eveniet nostrum, est tempore! Nostrum quidem cumque totam ipsam.</p>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">View Details</a>
+                                <a href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
 
@@ -397,9 +215,8 @@ About Area
                         </div>
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Industrial Refrigerator</a></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium sapiente cum eveniet nostrum, est tempore! Nostrum quidem cumque totam ipsam.</p>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">View Details</a>
+                                <a href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
 
@@ -413,9 +230,8 @@ About Area
                         </div>
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Hot Holding Cabinet</a></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium sapiente cum eveniet nostrum, est tempore! Nostrum quidem cumque totam ipsam.</p>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">View Details</a>
+                                <a href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -428,9 +244,8 @@ About Area
                         </div>
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Deep Fryer</a></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium sapiente cum eveniet nostrum, est tempore! Nostrum quidem cumque totam ipsam.</p>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">View Details</a>
+                                <a href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -443,9 +258,8 @@ About Area
                         </div>
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Commercial Dishwasher</a></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium sapiente cum eveniet nostrum, est tempore! Nostrum quidem cumque totam ipsam.</p>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">View Details</a>
+                                <a href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -458,9 +272,8 @@ About Area
                         </div>
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Food Preparation Equipment</a></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium sapiente cum eveniet nostrum, est tempore! Nostrum quidem cumque totam ipsam.</p>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">View Details</a>
+                                <a href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -998,173 +811,4 @@ About Area
     </div>
 
 
-    <footer class="footer-wrapper footer-layout1" data-bg-src="assets/img/trk/top-about-1.jpg">
-        <div class="widget-area">
-            <div class="container">
-                <div class="row justify-content-between">
-                    <div class="col-md-6 col-xl-5">
-                        <div class="widget newsletter-widget footer-widget">
-                            <img src="assets/img/trk/TRK_Logo.png" alt="" style="width:250px;margin-bottom:10px">
-                            <p class="newsletter-text">Toprock Kitchen Equipment is established as a premier specialist in the region's hospitality sector, focusing on commercial kitchens, bakery, and laundry infrastructure. We deliver a comprehensive turnkey solution spanning from equipment supply and logistics to strategic project management, installation, and commissioning.</p>
-
-                            <div class="social-links">
-                                <div class="icon-group">
-                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
-                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                                    <a href="#"><i class="fab fa-instagram"></i></a>
-                                </div>
-                            </div>
-
-
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-xl-auto">
-                        <div class="widget widget_nav_menu footer-line footer-widget">
-                            <h3 class="widget_title">Quick Links</h3>
-                            <div class="menu-all-pages-container">
-                                <ul class="menu">
-                                    <li><a href="index.html">Home</a></li>
-                                    <li><a href="#">About us</a></li>
-                                    <li><a href="#">Services</a></li>
-                                    <li><a href="#">Products</a></li>
-                                    <li><a href="#">Projects</a></li>
-                                    <li><a href="#">Industries</a></li>
-                                    <li><a href="#">Contact Us</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-xl-auto">
-                        <div class="widget widget_nav_menu footer-widget">
-                            <h3 class="widget_title">Our Services</h3>
-                            <div class="menu-all-pages-container">
-                                <ul class="menu">
-                                    <li><a href="#">Commercial Laundry Equipments</a></li>
-                                    <li><a href="#">Commercial Kitchen Equipments</a></li>
-                                    <li><a href="#">Stainless Manufacturing</a></li>
-                                    <li><a href="#">Installation & Training</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-            <div class="copyright-wrap">
-                <div class="container">
-                    <div class="row gy-2 align-items-center">
-                        <div class="col-lg-5">
-                            <p class="copyright-text">Copyright <i class="fal fa-copyright"></i> 2026 <a href="index.html">Toprock Kitchen </a>. All Rights Reserved.</p>
-                        </div>
-                        <div class="col-lg-7 text-center text-lg-end">
-                            <div class="footer-links">
-                                <ul>
-                                    <li><a href="#">Terms of service</a></li>
-                                    <li><a href="#">Privacy policy</a></li>
-                                </ul>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <div class="grid-overlay">
-        <div class="grid-line"></div>
-        <div class="grid-line"></div>
-        <div class="grid-line"></div>
-        <div class="grid-line"></div>
-        <div class="grid-line"></div>
-
-    </div>
-
-
-    <!--********************************
-			Code End  Here 
-	******************************** -->
-    <!-- Scroll To Top -->
-    <div class="scroll-top">
-        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
-            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
-            </path>
-        </svg>
-    </div>
-
-    <!--==============================
-    All Js File
-============================== -->
-    <!-- Jquery -->
-    <script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
-    <!-- Swiper Slider -->
-    <script src="assets/js/swiper-bundle.min.js"></script>
-    <!-- Bootstrap -->
-    <script src="assets/js/bootstrap.min.js"></script>
-    <!-- Magnific Popup -->
-    <script src="assets/js/jquery.magnific-popup.min.js"></script>
-    <!-- Counter Up -->
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <!-- Circle Progress -->
-    <script src="assets/js/circle-progress.js"></script>
-    <!-- Range Slider -->
-    <script src="assets/js/jquery-ui.min.js"></script>
-    <!-- Imagesloadedr -->
-    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
-    <!-- isotope -->
-    <script src="assets/js/isotope.pkgd.min.js"></script>
-    <!-- Nice-select -->
-    <script src="assets/js/nice-select.min.js"></script>
-    <!-- wow -->
-    <script src="assets/js/wow.min.js"></script>
-
-    <!-- 360 degree Js -->
-    <script src="assets/js/threesixty.min.js"></script>
-    <script src="assets/js/panolens.min.js"></script>
-
-    <!-- gsap area start -->
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/SplitText.js"></script>
-    <script src="assets/js/SplitType.js"></script>
-    <!-- Lenis Js -->
-    <script src="assets/js/lenis.min.js"></script>
-
-    <script src="assets/js/CustomEase.min.js"></script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-    <!-- gsap area end -->
-
-    <!-- Main Js File -->
-    <script src="assets/js/main.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <script>
-        $('.owl-carousel').owlCarousel({
-            loop: true,
-            margin: 20,
-            nav: false,
-            dots: false,
-            responsive: {
-                0: {
-                    items: 1
-                },
-                600: {
-                    items: 3
-                },
-                1000: {
-                    items: 3
-                }
-            }
-        })
-    </script>
-
-    <script>
-        AOS.init();
-    </script>
-
-
-</body>
-
-</html>
+<?php include("footer.php")?>

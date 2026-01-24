@@ -1506,6 +1506,7 @@ $('.testi-box-tab .tab-btn').hover(function() {
     // hover reveal end
 
     /* header  title animation end */
+    
     if ($(".gallery-row").length > 0) {
         const imgzoom1 = document.querySelectorAll(".gallery-row .gallery-box");
 
