@@ -13,8 +13,8 @@
                                         <h1 class="hero-title" data-ani="slideinright" data-ani-delay="0.3s"> Complete Turnkey Solutions for Commercial Hospitality </h1>
                                         <p>From concept to commissioning, Toprock Kitchen Equipment delivers end-to-end solutions for commercial kitchens, bakeries, and laundry facilities—ensuring efficiency, reliability, and seamless execution at every stage.</p>
                                         <div class="btn-group justify-content-xl-start justify-content-center" data-ani="slideinright" data-ani-delay="0.5s">
-                                            <a href="#" class="th-btn style3">Know More Us</a>
-                                            <a href="#" class="th-btn white-btn">Enquire Now</a>
+                                            <a href="about.php" class="th-btn style3">Know More Us</a>
+                                            <a href="products.php" class="th-btn white-btn">View Products</a>
                                         </div>
                                         <!-- <div class="float-icon">
                                             <img src="assets/img/trk/banner-float-1.png" alt="">
@@ -35,8 +35,8 @@
                                         <h1 class="hero-title" data-ani="slideinright" data-ani-delay="0.3s"> Engineering Excellence for Professional Kitchens & Beyond</h1>
                                         <p>We specialize in designing, supplying, installing, and managing world-class hospitality infrastructure, supported by expert technicians, strategic project management, and dependable after-sales service.</p>
                                         <div class="btn-group justify-content-xl-start justify-content-center" data-ani="slideinright" data-ani-delay="0.5s">
-                                            <a href="#" class="th-btn style3">Know More Us</a>
-                                            <a href="#" class="th-btn white-btn">Explore Projects</a>
+                                            <a href="about.php" class="th-btn style3">Know More Us</a>
+                                            <a href="projects.php" class="th-btn white-btn">Explore Projects</a>
                                         </div>
                                     </div>
                                 </div>
@@ -54,8 +54,8 @@
                                         <h1 class="hero-title" data-ani="slideinright" data-ani-delay="0.3s"> Trusted Partner for Commercial Kitchen & Laundry Solutions</h1>
                                         <p>With robust logistics, advanced warehousing, and a skilled service team, Toprock ensures uninterrupted operations and long-term value for hospitality businesses across the region.</p>
                                         <div class="btn-group justify-content-xl-start justify-content-center" data-ani="slideinright" data-ani-delay="0.5s">
-                                            <a href="#" class="th-btn style3">Know More Us</a>
-                                            <a href="#" class="th-btn white-btn">Request a Quote</a>
+                                            <a href="about.php" class="th-btn style3">Know More Us</a>
+                                            <a href="products.php" class="th-btn white-btn">View Products</a>
                                         </div>
                                     </div>
                                 </div>
@@ -100,7 +100,7 @@ Cta Area
                 <div class="col-9">
                     <div class="title-area text-center mb-35">
                         <span class="sub-title style2 text-anime">our recent projects</span>
-                        <h2 class="sec-title split-text text-uppercase">We blend creativity, culture, and <span class="video-img"><img src="assets/img/shape/video-img.png" alt=""> <a href="https://www.youtube.com/watch?v=_sI_Ps7JSEk" class="video-btn popup-video">
+                        <h2 class="sec-title split-text text-uppercase">We blend creativity, culture, and <span class="video-img"><img src="assets/img/shape/video-img.png" alt=""> <a href="https://www.youtube.com/watch?v=9R9oPMq1T_A" class="video-btn popup-video">
                                     <i class="fa-sharp fa-solid fa-play"></i></a></span> comfort to redefine <span>hospitality</span>
                             environments.</h2>
                     </div>
@@ -164,7 +164,7 @@ About Area
                             <p class="wow fadeInUp" data-wow-delay=".4s">At TRK, we specialize in providing end-to-end commercial kitchen equipment solutions for hotels, restaurants, cafés, cloud kitchens, cafeterias, and institutional facilities. Our offerings are designed to enhance workflow efficiency, maintain the highest hygiene standards, and support long-term operational performance.</p>
                         </div>
                         <div class="btn-group mt-45 wow fadeInUp" data-wow-delay=".4s">
-                            <a href="#" class="th-btn style4">Read More</a>
+                            <a href="about.php" class="th-btn style4">Read More</a>
                             <div class="box-profile">
                                 <div class="box-author">
                                     <img src="./assets/img/trk/murali-sir.jpg" alt="Avater">
@@ -201,7 +201,7 @@ About Area
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Heavy-Duty Cooking Range</a></h3>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">Enquire Now</a>
+                                <a href="#"  type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
 
@@ -216,7 +216,7 @@ About Area
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Industrial Refrigerator</a></h3>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">Enquire Now</a>
+                                <a  type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
 
@@ -231,7 +231,7 @@ About Area
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Hot Holding Cabinet</a></h3>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">Enquire Now</a>
+                                <a  type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -245,7 +245,7 @@ About Area
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Deep Fryer</a></h3>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">Enquire Now</a>
+                                <a  type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -259,7 +259,7 @@ About Area
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Commercial Dishwasher</a></h3>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">Enquire Now</a>
+                                <a  type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -273,7 +273,7 @@ About Area
                         <div class="product-content">
                             <h3 class="product-title"><a href="#">Food Preparation Equipment</a></h3>
                             <div class="btn-group justify-content-between">
-                                <a href="#" class="th-btn black-border">Enquire Now</a>
+                                <a  type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#" class="th-btn black-border">Enquire Now</a>
                             </div>
                         </div>
                     </div>
@@ -281,7 +281,7 @@ About Area
             </div>
             <div class="row">
                 <div class="btn-group mt-45 wow fadeInUp" data-wow-delay=".4s">
-                    <a href="#" class="th-btn style4">View All Products</a>
+                    <a href="products.php" class="th-btn style4">View All Products</a>
                 </div>
             </div>
         </div>
@@ -426,7 +426,7 @@ About Area
 
 
     <section class="counter-sec-new">
-        <div class="space overflow-hidden">
+        <div class="space overflow-hidden" style="padding: 70px 0px;">
             <div class="container">
                 <div class="counter-card_wrapp">
                     <div class="counter-card wow fadeInUp" data-wow-delay=".2s">

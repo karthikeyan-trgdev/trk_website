@@ -52,7 +52,7 @@
                         <h5 class="box-title">Email Address</h5>
                         <p class="box-text">
                             <a href="#">info@toprockitchen.com</a>
-                            <a href="#">info@toprockinteriors.com</a>
+                            <a href="mailto:info@toprockinteriors.com">info@toprockinteriors.com</a>
                         </p>
                     </div>
                 </div>
@@ -65,7 +65,7 @@
     <div class="container">
         <div class="row gy-4">
             <div class="col-xl-6">
-                <form action="mail.php" method="POST" class="contact-form ajax-contact">
+                <form class="contact-form ajax-contact">
                     <div class="title-area">
                         <span class="sub-title style2 text-anime">get in touch</span>
                         <h2 class="sec-title  split-text">Transforming <span class="text-theme"> Visions </span> Into Reality</h2>

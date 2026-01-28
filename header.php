@@ -33,6 +33,7 @@
     <meta name="theme-color" content="#ffffff">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.17/dist/lenis.css">
 
 
 
@@ -99,19 +100,19 @@
         <div class="th-menu-area text-center">
             <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
             <div class="mobile-logo">
-                <a href="index.html"><img src="assets/img/trk/TRK_Logo.png" alt="Faren "></a>
+                <a href="index.php"><img src="assets/img/trk/TRK_Logo.png" alt="Faren"></a>
             </div>
 
             <div class="th-mobile-menu">
                 <ul>
                     <li>
-                        <a href="index.html">Home</a>
+                        <a href="index.php">Home</a>
                     </li>
                     <li>
-                        <a href="#">About us</a>
+                        <a href="about.php">About us</a>
                     </li>
                     <li>
-                        <a href="#">Services</a>
+                        <a href="services.php">Services</a>
                     </li>
                     <li>
                         <a href="products.php">Products</a>
@@ -135,20 +136,20 @@
                     <div class="row align-items-center justify-content-between">
                         <div class="col-auto">
                             <div class="header-logo">
-                                <a href="index.html"><img src="assets/img/trk/TRK_Logo.png" alt="Toprock Kitchen"></a>
+                                <a href="index.php"><img src="assets/img/trk/TRK_Logo.png" alt="Toprock Kitchen"></a>
                             </div>
                         </div>
                         <div class="col-auto">
                             <nav class="main-menu d-none d-lg-inline-block">
                                 <ul>
                                     <li>
-                                        <a href="index.html">Home</a>
+                                        <a href="index.php">Home</a>
                                     </li>
                                     <li>
-                                        <a href="#">About us</a>
+                                        <a href="about.php">About us</a>
                                     </li>
                                     <li>
-                                        <a href="#">Services</a>
+                                        <a href="services.php">Services</a>
                                     </li>
                                     <li>
                                         <a href="products.php">Products</a>
@@ -162,7 +163,7 @@
                         </div>
                         <div class="col-auto">
                             <div class="header-button d-none d-lg-flex">
-                                <a href="#" class="th-btn black-border">Request a Quote</a>
+                                <a type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" href="#" class="th-btn black-border">Request a Quote</a>
                             </div>
                             <div class="header-button">
                                 <button type="button" class="th-menu-toggle d-inline-block d-lg-none"><i class="far fa-bars"></i></button>
